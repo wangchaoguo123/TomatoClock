@@ -1,0 +1,13 @@
+{
+    "sessions": [],
+    "settings": {
+        "focus_duration": 15,
+        "short_break_duration": 5,
+        "long_break_duration": 15,
+        "cycles_before_long_break": 4,
+        "auto_start_break": false,
+        "auto_start_focus": false,
+        "notification_sound": true
+    },
+    "achievements": {}
+}

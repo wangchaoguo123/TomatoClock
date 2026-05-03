@@ -51,7 +51,7 @@ OUT_FILE_NAME = "TomatoClock"
 SET_ICON_FLG = 1
 
 # 图标路径：应用图标文件路径（仅支持.ico格式）
-ICON_PATH = os.path.join(PROJECT_ROOT, "img", "tomato.ico")
+ICON_PATH = os.path.join(PROJECT_ROOT, "img", "tb.ico")
 
 # 输出目录：打包输出根目录
 DIST_DIR = os.path.join(PROJECT_ROOT, "dist")
@@ -64,8 +64,9 @@ ONE_FILE_MODE = True
 
 # 需要打包的资源文件（通过PyInstaller --add-data参数）
 # 格式：(源路径, 目标相对路径)
+# 注意：数据文件存储在用户目录下，不需要打包
 PYINSTALLER_DATAS = [
-    (os.path.join(PROJECT_ROOT, "data"), "data"),
+    (os.path.join(PROJECT_ROOT, "img"), "img"),
 ]
 
 # 需要复制到dist目录的非代码文件
